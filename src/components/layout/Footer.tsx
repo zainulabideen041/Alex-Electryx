@@ -132,6 +132,7 @@ export const Footer = () => {
               href="https://www.myntrixers.com"
               target="_blank"
               rel="noopener noreferrer"
+              className="text-primary hover:text-primary/80 transition-colors font-medium underline decoration-primary/30 hover:decoration-primary"
             >
               Myntrix Technologies
             </a>

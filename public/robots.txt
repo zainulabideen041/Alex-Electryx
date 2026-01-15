@@ -1,0 +1,12 @@
+# robots.txt for ElectryX
+# https://electryx.vercel.app
+
+# Allow all search engines to crawl the entire site
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://electryx.vercel.app/sitemap.xml
+
+# Crawl-delay (optional, helps prevent server overload)
+Crawl-delay: 1
